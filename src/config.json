@@ -1,0 +1,11 @@
+{
+  "salesOrderServiceJwtTokenUrl": "http://localhost:5000/v1/Token/client",
+  "registrationUrl": "http://localhost:5000/v1/Subscriptions",
+  "salesOrderServiceClientId": "your-client-id-here",
+  "salesOrderServiceClientSecret": "your-client-secret-here",
+  "netsuiteJwtTokenUrl": "http://localhost:5000/v1/Token/client",
+  "netsuiteClientId": "your-client-id-here",
+  "netsuiteClientSecret": "your-client-secret-here",
+  "callbackUrl": "http://localhost:3000/restlet/post",
+  "orderServicePatchUrl": "http://localhost:5000/v1/orders"
+}

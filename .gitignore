@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.vscode/
+npm-debug.log
+.env
+src/registration-token.json
+rollup.cache/
+*.tsbuildinfo
+yarn-debug.log*
+yarn-error.log*
+
